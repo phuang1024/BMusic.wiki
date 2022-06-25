@@ -20,4 +20,5 @@ endorses, supports, or sponsors this project.
 - Audio editor (if desired): [Audacity](https://www.audacityteam.org)
 - 3D creation: [Blender](https://blender.org)
 - 3D software API: [Python](https://python.org) (packaged inside Blender).
-- Video Editor: [Blender](https://blender.org)
+- Video editor: [FFmpeg](https://ffmpeg.org)
+- GUI video editor: [Blender](https://blender.org)
