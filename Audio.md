@@ -18,3 +18,7 @@ If you are using FluidSynth and FFmpeg, run this command to generate the audio:
 
 Replace capitalized words with respective values or file paths. A gain of 1 to 2 usually
 works.
+
+## Processing
+
+Use an audio editor to process the audio until you are fine with it.
