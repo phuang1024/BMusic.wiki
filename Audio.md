@@ -1,5 +1,3 @@
-# Audio
-
 Recording, creating, and editing audio.
 
 Recording good MIDI and audio is essential to the final product, as the audio is what
