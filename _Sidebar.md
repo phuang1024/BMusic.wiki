@@ -1,3 +1,5 @@
 - [Home](Home)
   - [About](About)
 - [Audio](Audio)
+- Animation
+  - [Setup](Animation-Setup)
