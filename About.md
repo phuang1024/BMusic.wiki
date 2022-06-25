@@ -1,5 +1,3 @@
-## About
-
 Musical animations are virtual concerts where computer generated musical instruments
 play music.
 
