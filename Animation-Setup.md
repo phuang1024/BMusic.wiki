@@ -14,3 +14,5 @@ https://github.com/phuang1024/bmusic/releases/latest
 
 In Blender, set the scripts directory by going to Preferences > File Paths > Scripts.
 Point it to the folder marked "set in preferences" above, and save preferences.
+
+To test it, run `import bmusic` in Blender Python.
