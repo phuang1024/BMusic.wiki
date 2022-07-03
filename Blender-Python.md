@@ -1,0 +1,1 @@
+Blender provides a Python API. Docs are on Blender's website: https://docs.blender.org/api/current/index.html
