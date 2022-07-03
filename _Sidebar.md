@@ -2,5 +2,5 @@
   - [About](About)
 - [Audio](Audio)
 - Animation
-  - [BPY](Blender Python)
-  - [Setup](Animation Setup)
+  - [BPY](Blender-Python)
+  - [Setup](Animation-Setup)
